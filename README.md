@@ -66,7 +66,7 @@ The dashboard provides the following key insights:
 ## 📸 Dashboard Preview
 ![Amazon Prime Video Dashboard](Screenshot%20(51).png)
 
----
+
 
 ## 🚀 How to Use the Project
 1. Clone or download this repository
